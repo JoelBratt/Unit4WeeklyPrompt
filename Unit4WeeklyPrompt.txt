@@ -1,0 +1,5 @@
+What kinds of information are text files good for storing? I think for this question a good place to start is what file types are text files so we can look at examples. 
+One of the most common text file types is .txt but there are many more such as .json, .csv, and .log. To do some learning about this question, I am going to be looking at files for a server for a game I have been playing. 
+One of the most useful things is logs. This is where the program encounters an error and the snippet of code that produces the overall error is made into a txt file and placed in a folder as crashlog.txt, 
+which is great for trying to read what error occurred. Some other things that are stored in text files are .json files. The multiple json files are lists containing things like banned IPs or players with admin permissions. 
+Another one of the text files is a txt file called arguments, which lets you change certain variables to be read by a different file which would affect how the server runs.
